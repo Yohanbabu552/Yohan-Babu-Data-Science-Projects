@@ -15,8 +15,8 @@ This project requires the `n8n-mcp` MCP server. Configure it in `.mcp.json`:
       "env": {
         "MCP_MODE": "stdio",
         "LOG_LEVEL": "error",
-        "N8N_API_URL": "http://localhost:5678/api/v1",
-        "N8N_API_KEY": "your-api-key-here"
+        "N8N_API_URL": "https://n8n.iksulalive.com/api/v1",
+        "N8N_API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIwYzNlOTQxYi1jNDNjLTQyZGYtOWEyYy1lM2M4MjUzYzM1NWUiLCJpc3MiOiJuOG4iLCJhdWQiOiJwdWJsaWMtYXBpIiwiaWF0IjoxNzcxMzA3NzkzLCJleHAiOjE3NzkwNzY4MDB9.FXWwhtrkDC-pCXbTfB44THmpXFv-AEunI4hKxwCMsnU"
       }
     }
   }
